@@ -155,42 +155,68 @@ categories:
 
   - name: Data Mining
     papers:
-# Evimaria's papers
-      - authors: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin
-        title: Attention is All You Need
-        venue: NeurIPS
-        year: 2017
-        url: https://arxiv.org/abs/1706.03762
-
-      - authors: Aditya Grover, Jure Leskovec
-        title: "node2vec: Scalable Feature Learning for Networks"
-        venue: KDD
-        year: 2016
-        url: https://arxiv.org/abs/1607.00653
-
-      - authors: Gruia Calinescu, Chandra Chekuri, Martin Pál, Jan Vondrák
-        title: Maximizing a Monotone Submodular Function Subject to a Matroid Constraint
-        venue: SIAM Journal of Computing
-        year: 2011
-        url: https://theory.stanford.edu/~jvondrak/data/submod-matroid.pdf
-
-      - authors: Nate Veldt, Austin R. Benson, Jon Kleinberg
-        title: The Generalized Mean Densest Subgraph Problem
-        venue: KDD
-        year: 2021
-        url: https://www.cs.cornell.edu/~arb/papers/generalized-densest-subgraph-KDD-2021.pdf
-
-      - authors: Piotr Indyk, Sandeep Silwal 
-        title: Faster Linear Algebra for Distance Matrices
-        venue: NeurIPS
-        year: 2022
-        url: https://papers.nips.cc/paper_files/paper/2022/file/e7599c4b309e39e444a7dcf92572fae1-Paper-Conference.pdf
-
+# 2026-2027 papers (6 total)
       - authors: Harald Steck, Chaitanya Ekanadham, Nathan Kallus
         title: Is Cosine-Similarity of Embeddings Really About Similarity?
         venue: WWW
         year: 2024
         url: https://dl.acm.org/doi/pdf/10.1145/3589335.3651526
+
+      - authors: Or David Shafran, Atticus Geiger, Mor Geva
+        title: Constructing Interpretable Features from Compositional Neuron Groups
+        venue: ACL
+        year: 2026
+        url: https://aclanthology.org/2026.acl-long.1959.pdf
+
+      - authors: Sho Yokoi, Han Bao, Hiroto Kurita, Hidetoshi Shimodaira
+        title: Zipfian Whitening
+        venue: NeurIPS
+        year: 2024
+        url: https://papers.nips.cc/paper_files/paper/2024/file/dd1fef536655685898a6602bfbf16857-Paper-Conference.pdf
+
+      - authors: David Alvarez-Melis, Tommi S. Jaakkola
+        title: Gromov-Wasserstein Alignment of Word Embedding Spaces
+        venue: EMNLP
+        year: 2018
+        url: https://aclanthology.org/D18-1214.pdf
+
+      - authors: Juho Lee, Yoonho Lee, Jungtaek Kim, Adam Kosiorek, Seungjin Choi, Yee Whye Teh
+        title: "Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks"
+        venue: ICML
+        year: 2019
+        url: https://proceedings.mlr.press/v97/lee19d/lee19d.pdf
+
+      - authors: Gruia Calinescu, Chandra Chekuri, Martin Pál, Jan Vondrák
+        title: Maximizing a Monotone Submodular Function Subject to a Matroid Constraint
+        venue: SIAM Journal on Computing
+        year: 2011
+        url: https://epubs.siam.org/doi/pdf/10.1137/080733991
+
+# Previous exam's papers (removed from this year's list)
+      # - authors: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin
+      #   title: Attention is All You Need
+      #   venue: NeurIPS
+      #   year: 2017
+      #   url: https://arxiv.org/abs/1706.03762
+
+      # - authors: Aditya Grover, Jure Leskovec
+      #   title: "node2vec: Scalable Feature Learning for Networks"
+      #   venue: KDD
+      #   year: 2016
+      #   url: https://arxiv.org/abs/1607.00653
+
+      # - authors: Nate Veldt, Austin R. Benson, Jon Kleinberg
+      #   title: The Generalized Mean Densest Subgraph Problem
+      #   venue: KDD
+      #   year: 2021
+      #   url: https://www.cs.cornell.edu/~arb/papers/generalized-densest-subgraph-KDD-2021.pdf
+
+      # - authors: Piotr Indyk, Sandeep Silwal
+      #   title: Faster Linear Algebra for Distance Matrices
+      #   venue: NeurIPS
+      #   year: 2022
+      #   url: https://papers.nips.cc/paper_files/paper/2022/file/e7599c4b309e39e444a7dcf92572fae1-Paper-Conference.pdf
+
 
 #Babis' papers
       # - authors: Hung Q. Ngo, Ely Porat, Christopher Ré, Atri Rudra
